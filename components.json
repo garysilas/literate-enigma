@@ -21,5 +21,8 @@
   },
   "menuColor": "default",
   "menuAccent": "subtle",
-  "registries": {}
+  "registries": {
+    "@shadcn": "https://ui.shadcn.com/r/{name}.json",
+    "@my-components": "https://www.shadcn.io/r/{name}.json?token=f73264e933691a9cbbf5713c561f682eebef9cb51e44ecd5c594ed79a56ee6f0"
+  }
 }
